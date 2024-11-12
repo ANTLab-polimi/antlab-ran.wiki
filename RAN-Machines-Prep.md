@@ -19,3 +19,16 @@ Add a line containing `/nas /etc/auto.nfs --ghost` in `/etc/auto.master`. You ca
 ```
 sudo sh -c 'echo "/nas /etc/auto.nfs --ghost" >> /etc/auto.master'
 ```
+Add a line containing `ran_images 10.79.36.132:/ran_images` to the file `/etc/aut.nfs`:
+```
+sudo sh -c 'echo "ran_images 10.79.36.132:/ran_images" >> /etc/auto.nfs'
+```
+Finally, restart `autofs`:
+```
+sudo systemctl restart autofs
+```
+
+Test if everything works as expected, you should see the RAN images with the following command:
+```
+ls /nas/ran_images
+```

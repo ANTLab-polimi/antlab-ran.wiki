@@ -5,6 +5,11 @@ Create a new container with Ubuntu 22.04, we will call it `oai-gnb`:
 lxc init ubuntu:22.04 oai-gnb
 ```
 
+Set container privileges:
+```
+lxc config set oai-gnb security.privileged true
+```
+
 Configure the usb passthrough in order to use the USRP B210 in the container:
 ```
 sudo lxc config device add oai-gnb usrp usb vendorid=2500 productid=0020

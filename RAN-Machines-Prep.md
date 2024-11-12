@@ -32,3 +32,13 @@ Test if everything works as expected, you should see the RAN images with the fol
 ```
 ls /nas/ran_images
 ```
+
+# LXC preparation 
+Install the required software:
+```
+sudo snap install lxd
+```
+Run the following command and press enter for every question asked:
+```
+lxd init
+```

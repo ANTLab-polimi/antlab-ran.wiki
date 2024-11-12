@@ -1,0 +1,1 @@
+This wiki page will guide you through preparing an Ubuntu machine to host RAN nodes. 

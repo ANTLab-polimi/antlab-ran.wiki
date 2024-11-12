@@ -29,4 +29,21 @@ Now build OAI gNB and UE:
 
 # USRP B210 Configuration and test
 
+Copy the content of this [configuration file](https://github.com/ANTLab-polimi/antlab-ran/blob/main/ran/configurations/b210-remotecore/gnb_b210.conf) in a new file called `gnb_b210.conf` in the folder `openairinterface5g/`.
 
+Then find the IP address of the interface `eth1` by running this command:
+```
+ip -4 addr show eth1 | grep -oP '(?<=inet\s)\d+(\.\d+){3}'
+```
+
+Open the configuration file:
+```
+nano gnb_b210.conf
+```
+and search for `amf`: press `ctrl+w`, type amf and enter. 
+Now substitute the IP addresses in these lines
+```
+GNB_IPV4_ADDRESS_FOR_NG_AMF              = "10.79.5.157/24";
+GNB_IPV4_ADDRESS_FOR_NGU                 = "10.79.5.157/24";
+```
+with the IP that you have just found.

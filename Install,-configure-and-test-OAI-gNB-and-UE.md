@@ -1,10 +1,14 @@
 If this installation is done in a container, do not use `sudo`.
 
+# Prerequisites
+
 Install `git`:
 ```
 sudo apt update
 sudo apt install git
 ```
+
+# Install and build
 
 Clone OAI's repo: 
 ```
@@ -23,3 +27,4 @@ Now build OAI gNB and UE:
 ./build_oai --gNB --nrUE --ninja -w USRP --cmake-opt "-DCMAKE_C_FLAGS=-march=native -DCMAKE_CXX_FLAGS=-march=native"
 ```
 
+# USRP B210 Configuration and test

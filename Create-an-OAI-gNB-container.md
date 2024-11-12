@@ -58,4 +58,4 @@ lxc shell oai-gnb
 
 You are now inside the container, check if the eth1 interface has an IP by running `ip a`. If no IP has been assigned, run `dhclient eth1`.
 
-Now follow the instructions [[Install%2C-configure-and-test-OAI-gNB-and-UE]
+Now follow the instructions [[Install, configure and test OAI gNB and UE]

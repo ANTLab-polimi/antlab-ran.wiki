@@ -22,3 +22,4 @@ Now build OAI gNB and UE:
 ```
 ./build_oai --gNB --nrUE --ninja -w USRP --cmake-opt "-DCMAKE_C_FLAGS=-march=native -DCMAKE_CXX_FLAGS=-march=native"
 ```
+

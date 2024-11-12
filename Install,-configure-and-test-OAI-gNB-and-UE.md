@@ -50,3 +50,6 @@ with the IP that you have just found. Leave the `\24` as it is.
 
 Now copy the content of [this script](https://github.com/ANTLab-polimi/antlab-ran/blob/main/ran/configurations/b210-remotecore/run_gnb_b210.sh)
 in a file named `run_gnb_b210.sh` in the folder `/openeairinterface5g`. You can do this by running the command `nano run_gnb_b210.sh`.
+Finally run `chmod +x run_gnb_b210.sh`.
+
+You are ready to test the gNB. You can start it by running `./run_gnb_b210.sh`. 

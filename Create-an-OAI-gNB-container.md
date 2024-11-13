@@ -7,6 +7,7 @@ If your host machine is Ubuntu 22.04, the following command will allow you to in
 sudo apt-get install libuhd-dev uhd-host
 ```
 If your host machine is running another OS, you can refer to this page: [ettus](https://files.ettus.com/manual/page_install.html).
+
 Download USRP images by running the following script:
 ```
 /usr/lib/uhd/utils/uhd_images_downloader.py

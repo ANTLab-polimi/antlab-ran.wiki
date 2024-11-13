@@ -1,5 +1,24 @@
+# Prerequisites
 Before starting, make sure you have followed the instructions in [[RAN-Machines-Prep]].
 
+Before starting, if you care to use USRP radios for your deployment, make sure you have installed uhd on your host machine.
+If your host machine is Ubuntu 22.04, the following command will allow you to install the package: 
+```
+sudo apt-get install libuhd-dev uhd-host
+```
+If your host machine is running another OS, you can refer to this page: [ettus](https://files.ettus.com/manual/page_install.html).
+Download USRP images by running the following script:
+```
+/usr/lib/uhd/utils/uhd_images_downloader.py
+```
+And check whether your machine sees the USRP radios. At the same time, the machine will load the image onto the radio so that the container can use it. Run this command each time you plug the radio before entering the container:
+```
+find_uhd_devices
+```
+The expected output should include the details of each radio connected to the machine.
+
+
+# Start the container creation
 Create a new container with Ubuntu 22.04, we will call it `oai-gnb`:
 ```
 lxc init ubuntu:22.04 oai-gnb

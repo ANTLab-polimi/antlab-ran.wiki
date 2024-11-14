@@ -14,7 +14,7 @@ Download USRP images by running the following script:
 ```
 And check whether your machine sees the USRP radios. At the same time, the machine will load the image onto the radio so that the container can use it. Run this command each time you plug the radio before entering the container:
 ```
-find_uhd_devices
+uhd_find_devices
 ```
 The expected output should include the details of each radio connected to the machine.
 

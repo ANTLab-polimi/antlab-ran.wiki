@@ -13,6 +13,7 @@ To change lxc containers subnet addresses, check [lxc commands](https://github.c
 # Check AMF reachability
 1. open a terminal and `sudo tcpdump -n host AMF-ip`
 2. open another terminal and type `ping AMF-ip`.
+
 You should see that traffic is exchanged in both directions.
 
 # Configure gNB

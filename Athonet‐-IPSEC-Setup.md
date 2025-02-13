@@ -4,4 +4,5 @@
 3. Enable strongswan's service `sudo systemctl enable strongswan-started`
 3. Restart ipsec `sudo ipsec restart`
 4. Verify `sudo ipsec status`
+5. If `sudo ipsec status` doesn't show anything, 
 

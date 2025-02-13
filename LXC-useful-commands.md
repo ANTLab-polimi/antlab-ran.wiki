@@ -2,4 +2,5 @@
 * `lxc start/restart/stop container-name`
 * `lxc network list` shows the lxc-interface, with respective LAN and the binded interface
 * `lxc network edit lxc-interface` to edit the network interface. Restart the containers to apport changes
-* `lxc shell container-name` enters the shell of the active container-name
+* `lxc shell container-name` enters the shell of the active container-name. `exit` to go back to the host machine.
+ 

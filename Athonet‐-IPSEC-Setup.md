@@ -39,4 +39,4 @@ Be sure to include in your configuration file:
     };
 ```
 
-An example of configuration file can be found here: [gnb_ipsec.conf]
+An example of configuration file can be found here: [gnb_ipsec.conf](https://github.com/ANTLab-polimi/antlab-ran/blob/main/ran/configurations/b210-remotecore/run_gnb_b210.sh)

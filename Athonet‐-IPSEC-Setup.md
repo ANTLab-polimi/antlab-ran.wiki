@@ -30,7 +30,7 @@ Be sure to include in your configuration file:
     amf_ip_address      = ( { ipv4       = "AMF_ip_Athonet"; } );
 ```
 
-* And lastly, the IP address of your container, being sure that the address falls within the subnet granted for Network Elements
+* And lastly, the IP address of your container, being sure that the address falls both within the subnet granted for Network Elements and your lxc subnet
 ```
     NETWORK_INTERFACES :
     {
@@ -38,3 +38,5 @@ Be sure to include in your configuration file:
         GNB_IPV4_ADDRESS_FOR_NGU                 = "container_ip/24";
     };
 ```
+
+An example of configuration file can be found here: [gnb_ipsec.conf]

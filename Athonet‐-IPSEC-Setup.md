@@ -18,8 +18,23 @@ You should see that traffic is exchanged in both directions.
 
 # Configure gNB
 Be sure to include in your configuration file:
+
+* TAC, MCC, MNC and snssaiList as instructed
 ```
-// Tracking area code, 0x0000 and 0xfffe are reserved values
-tracking_area_code  =  1;
-plmn_list = ({ mcc = 001; mnc = 01; mnc_length = 2; snssaiList = ({ sst = 1; sd = 0x000017; }) }); # athonet
+    tracking_area_code  =  1;
+    plmn_list = ({ mcc = 001; mnc = 01; mnc_length = 2; snssaiList = ({ sst = 1; sd = 0x000017; }) }); # athonet
+```
+
+* AMF IP address correctly
+```
+    amf_ip_address      = ( { ipv4       = "AMF_ip_Athonet"; } );
+```
+
+* And lastly, the IP address of your container, being sure that the address falls within the subnet granted for Network Elements
+```
+    NETWORK_INTERFACES :
+    {
+        GNB_IPV4_ADDRESS_FOR_NG_AMF              = "container_ip/24";
+        GNB_IPV4_ADDRESS_FOR_NGU                 = "container_ip/24";
+    };
 ```

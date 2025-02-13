@@ -17,4 +17,7 @@ To change lxc containers subnet addresses, check [lxc commands](https://github.c
 You should see that traffic is exchanged in both directions.
 
 # Configure gNB
-
+Be sure to include in your configuration file:
+`// Tracking area code, 0x0000 and 0xfffe are reserved values
+    tracking_area_code  =  1;
+    plmn_list = ({ mcc = 001; mnc = 01; mnc_length = 2; snssaiList = ({ sst = 1; sd = 0x000017; }) }); # athonet`

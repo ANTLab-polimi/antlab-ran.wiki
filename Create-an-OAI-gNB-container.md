@@ -64,13 +64,29 @@ Here is an example of what you might get:
 ```
 `eno1` has an internal IP and that is the name of the interface we will use next. 
 
-Now run the following command:
+Now run the following command (making sure to change `eno1` with the actual name of the interface.):
 ```
 lxc config device add oai-gnb eth1 nic nictype=macvlan parent=eno1
 ```
-Make sure to change `eno1` in the previous command with the actual name of the interface.
 
-Start the container and attach a terminal:
+You may need to assign a specific subnet to your container list. (Skip this step if not needed. Continue at **Start the container and attach a terminal**)
+
+First thing, we need to identify the name of the lxc-subnet that we want to modify. To list all of them, run `lxc network list`. Here below is an example of what you might get:
+```
++----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
+|   NAME   |   TYPE   | MANAGED |      IPV4      |           IPV6           | DESCRIPTION | USED BY |  STATE  |
++----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
+| enp114s0 | physical | NO      |                |                          |             | 2       |         |
++----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
+| lxdbr0   | bridge   | YES     | 10.128.17.1/24 | fd42:d515:2b6:b214::1/64 |             | 5       | CREATED |
++----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
+| wlo1     | physical | NO      |                |                          |             | 0       |         |
++----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
+```
+We can only change non-physical interfaces. In this case, the name of the interface of the subnet that we want to modify is `lxdbr0`. Identify yours, change `lxdbr0` with the name of your interface and type: `lxc network edit lxdbr0`. It will pop-up a configuration file. Change the fields `ipv4.address` or `ipv6.address` as needed.
+
+
+**Start the container and attach a terminal**:
 ```
 lxc start oai-gnb
 lxc shell oai-gnb

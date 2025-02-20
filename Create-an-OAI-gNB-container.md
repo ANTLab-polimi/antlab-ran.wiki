@@ -83,8 +83,7 @@ First thing, we need to identify the name of the lxc-subnet that we want to modi
 | wlo1     | physical | NO      |                |                          |             | 0       |         |
 +----------+----------+---------+----------------+--------------------------+-------------+---------+---------+
 ```
-We can only change non-physical interfaces. In this case, the name of the interface of the subnet that we want to modify is `lxdbr0`. Identify yours, change `lxdbr0` with the name of your interface and type: `lxc network edit lxdbr0`. It will pop-up a configuration file. Change the fields `ipv4.address` or `ipv6.address` as needed.
-
+We can only change non-physical interfaces. In this case, the name of the interface of the subnet that we want to modify is `lxdbr0`. Identify yours, change `lxdbr0` with the name of your interface, and type: `lxc network edit lxdbr0`. It will pop up a configuration file. Change the fields `ipv4.address` or `ipv6.address` as needed. Save and exit, type `Ctrl+X`, then `Y`. To check whether the lxc subnet has been modified successfully, run again `lxc network list`.
 
 **Start the container and attach a terminal**:
 ```

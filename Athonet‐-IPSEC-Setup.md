@@ -8,7 +8,7 @@ To change lxc containers subnet addresses, check [lxc commands](https://github.c
 3. Enable strongswan's service `sudo systemctl enable strongswan-started`
 4. Restart ipsec `sudo ipsec restart`
 5. Verify `sudo ipsec status`
-5. If `sudo ipsec status` doesn't show anything, check with: `tail -f syslog ` or `tail -f syslog | grep charon`
+5. If `sudo ipsec status` doesn't show anything, check with: `tail -f /var/log/syslog ` or `tail -f /var/log/syslog | grep charon`
 
 Useful bib: [IPSec within lxc containers](https://archives.flockport.com/connect-lxc-containers-with-an-ipsec-vpn/), [strongswan documentation](https://docs.strongswan.org/docs/latest/howtos/introduction.html), [strongswan example](https://www.strongswan.org/testing/testresults/ikev2/nat-rw-psk/)
 

@@ -1,7 +1,7 @@
 # Prerequisites
 Before starting, make sure you have followed the instructions in [[RAN-Machines-Prep]].
 
-Before starting, if you care to use USRP radios for your deployment, make sure you have installed uhd on your host machine.
+Before starting, if you care to use USRP radios for your deployment, make sure you have installed uhd on your host machine. However, if you plan to test the network with a simulated channel, you can skip to "Start the container creation".
 If your host machine is Ubuntu 22.04, the following command will allow you to install the package: 
 ```
 sudo apt-get install libuhd-dev uhd-host

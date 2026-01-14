@@ -14,7 +14,7 @@ Download USRP images by running the following script:
 ```
 sudo /usr/lib/uhd/utils/uhd_images_downloader.py
 ```
-And check whether your machine sees the USRP radios. At the same time, the machine will load the image onto the radio so that the container can use it. Run this command each time you plug the radio before entering the container:
+And check whether your machine sees the USRP radios. At the same time, the machine will load the image onto the radio so that the RAN can use it. Run this command each time you plug the radio before starting the gNB:
 ```
 uhd_find_devices
 ```

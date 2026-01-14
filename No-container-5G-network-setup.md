@@ -52,7 +52,7 @@ Now build OAI gNB and UE:
 
 For the RAN to work properly with the USRP, we need to create a proper configuration file that ensures that the parameters set, are within the USRP capabilities. Choose your USRP model, and start from there.
 
-## B210
+### B210
 
 Copy the content of this [configuration file](https://github.com/ANTLab-polimi/antlab-ran/blob/main/ran/configurations/b210-remotecore/gnb_b210.conf) in a new file called `gnb_b210.conf` in the folder `openairinterface5g/`. You can do this by running the command `nano gnb_b210.conf`.
 
@@ -77,7 +77,7 @@ Now copy the content of [this script](https://github.com/ANTLab-polimi/antlab-ra
 in a file named `run_gnb_b210.sh` in the folder `/openeairinterface5g`. You can do this by running the command `nano run_gnb_b210.sh`.
 Finally run `chmod +x run_gnb.sh`.
 
-## X310
+### X310
 
 Copy the content of this [configuration file](https://gitlab.eurecom.fr/oai/openairinterface5g/-/blob/develop/targets/PROJECTS/GENERIC-NR-5GC/CONF/gnb.band78.sa.fr1.106PRB.2x2.usrpn310.conf?ref_type=heads) in a new file called `gnb_x310.conf` in the folder `openairinterface5g/`. You can do this by running the command `nano gnb_x310.conf`.
 

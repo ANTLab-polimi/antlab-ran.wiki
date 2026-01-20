@@ -43,9 +43,14 @@ cd openairinterface5g/cmake_targets/
 During the installation, you might be required to press Enter. 
 If you see any ERROR messages during the installation, do not ignore them. Try to solve them before it is too late. On the contrary, you can ignore the WARNING messages.
 
-Now build OAI gNB and UE:
+Now build OAI gNB:
 ```
-./build_oai --gNB --nrUE --ninja -w USRP --cmake-opt "-DCMAKE_C_FLAGS=-march=native -DCMAKE_CXX_FLAGS=-march=native"
+./build_oai --ninja --gNB -w USRP
+```
+
+If you also want to build OAI UE:
+```
+./build_oai --ninja --gNB --nrUE -w USRP
 ```
 
 # Configuration and Test 
